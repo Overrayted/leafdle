@@ -5768,6 +5768,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8480193.png"
   },
   {
+    "id": 8480196,
+    "name": "Jacob Bryson",
+    "position": "D",
+    "jerseyNumber": 78,
+    "currentTeam": "DET",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2017,
+    "draftTeam": "BUF",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8480196.png"
+  },
+  {
     "id": 8480208,
     "name": "Drake Batherson",
     "position": "R",
@@ -6370,20 +6384,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480878.png"
   },
   {
-    "id": 8480879,
-    "name": "Jacob Bernard-Docker",
-    "position": "D",
-    "jerseyNumber": 25,
-    "currentTeam": "DET",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2018,
-    "draftTeam": "OTT",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8480879.png"
-  },
-  {
     "id": 8480891,
     "name": "Michael Kesselring",
     "position": "D",
@@ -6720,6 +6720,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8481161.png"
   },
   {
+    "id": 8481163,
+    "name": "Chase Wouters",
+    "position": "C",
+    "jerseyNumber": 21,
+    "currentTeam": "VAN",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8481163.png"
+  },
+  {
     "id": 8481167,
     "name": "Brayden Pachal",
     "position": "D",
@@ -6886,6 +6900,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8481528.png"
+  },
+  {
+    "id": 8481529,
+    "name": "Trent Miner",
+    "position": "G",
+    "jerseyNumber": 50,
+    "currentTeam": "COL",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": 2019,
+    "draftTeam": "COL",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8481529.png"
   },
   {
     "id": 8481532,
@@ -8162,6 +8190,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482171.png"
   },
   {
+    "id": 8482172,
+    "name": "Landon Slaggert",
+    "position": "L",
+    "jerseyNumber": 84,
+    "currentTeam": "CHI",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": 2020,
+    "draftTeam": "CHI",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482172.png"
+  },
+  {
     "id": 8482175,
     "name": "JJ Peterka",
     "position": "R",
@@ -8468,6 +8510,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8482516.png"
+  },
+  {
+    "id": 8482518,
+    "name": "Lucas Mercuri",
+    "position": "C",
+    "jerseyNumber": 75,
+    "currentTeam": "TBL",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2020,
+    "draftTeam": "CAR",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482518.png"
   },
   {
     "id": 8482641,
@@ -9828,6 +9884,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483609.png"
   },
   {
+    "id": 8483668,
+    "name": "Nikke Kokko",
+    "position": "G",
+    "jerseyNumber": 39,
+    "currentTeam": "SEA",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": 2022,
+    "draftTeam": "SEA",
+    "nationality": "FIN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483668.png"
+  },
+  {
     "id": 8483669,
     "name": "Adam Sykora",
     "position": "L",
@@ -10260,20 +10330,6 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484197.png"
-  },
-  {
-    "id": 8484201,
-    "name": "Nico Myatovic",
-    "position": "L",
-    "jerseyNumber": 48,
-    "currentTeam": "ANA",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2023,
-    "draftTeam": "ANA",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484201.png"
   },
   {
     "id": 8484210,
