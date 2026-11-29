@@ -6902,20 +6902,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8481528.png"
   },
   {
-    "id": 8481529,
-    "name": "Trent Miner",
-    "position": "G",
-    "jerseyNumber": 50,
-    "currentTeam": "COL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2019,
-    "draftTeam": "COL",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8481529.png"
-  },
-  {
     "id": 8481532,
     "name": "Alex Turcotte",
     "position": "C",
@@ -7446,20 +7432,6 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481692.png"
-  },
-  {
-    "id": 8481704,
-    "name": "Juuso Parssinen",
-    "position": "C",
-    "jerseyNumber": 71,
-    "currentTeam": "NYR",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": 2019,
-    "draftTeam": "NSH",
-    "nationality": "FIN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481704.png"
   },
   {
     "id": 8481708,
@@ -9030,20 +9002,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8482803.png"
   },
   {
-    "id": 8482806,
-    "name": "William Trudeau",
-    "position": "D",
-    "jerseyNumber": 85,
-    "currentTeam": "NSH",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2021,
-    "draftTeam": "MTL",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8482806.png"
-  },
-  {
     "id": 8482807,
     "name": "Ethan Del Mastro",
     "position": "D",
@@ -9392,6 +9350,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8483450.png"
+  },
+  {
+    "id": 8483455,
+    "name": "Isaac Howard",
+    "position": "L",
+    "jerseyNumber": 53,
+    "currentTeam": "EDM",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": 2022,
+    "draftTeam": "TBL",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8483455.png"
   },
   {
     "id": 8483457,
@@ -9784,6 +9756,20 @@
     "nationality": "RUS",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8483525.png"
+  },
+  {
+    "id": 8483532,
+    "name": "Clay Stevenson",
+    "position": "G",
+    "jerseyNumber": 33,
+    "currentTeam": "WSH",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8483532.png"
   },
   {
     "id": 8483546,
@@ -10190,20 +10176,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484148.png"
-  },
-  {
-    "id": 8484149,
-    "name": "Gavin Brindley",
-    "position": "C",
-    "jerseyNumber": 54,
-    "currentTeam": "COL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2023,
-    "draftTeam": "CBJ",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484149.png"
   },
   {
     "id": 8484152,
