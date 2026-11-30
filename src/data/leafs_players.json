@@ -12674,14 +12674,14 @@
     "name": "Justin Holl",
     "position": "D",
     "jerseyNumber": 3,
-    "currentTeam": "Retired / Inactive",
-    "division": null,
-    "conference": null,
+    "currentTeam": "WSH",
+    "division": "Metropolitan",
+    "conference": "Eastern",
     "draftYear": 2010,
     "draftTeam": "CHI",
     "nationality": "USA",
-    "isActive": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20222023/TOR/8475718.png"
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8475718.png"
   },
   {
     "id": 8475735,
@@ -13584,14 +13584,14 @@
     "name": "Pierre Engvall",
     "position": "L",
     "jerseyNumber": 47,
-    "currentTeam": "Retired / Inactive",
-    "division": null,
-    "conference": null,
+    "currentTeam": "NYI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
     "draftYear": 2014,
     "draftTeam": "TOR",
     "nationality": "SWE",
-    "isActive": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20222023/TOR/8478115.png"
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8478115.png"
   },
   {
     "id": 8478131,

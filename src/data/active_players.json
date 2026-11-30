@@ -840,6 +840,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8475717.png"
   },
   {
+    "id": 8475718,
+    "name": "Justin Holl",
+    "position": "D",
+    "jerseyNumber": 4,
+    "currentTeam": "WSH",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2010,
+    "draftTeam": "CHI",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8475718.png"
+  },
+  {
     "id": 8475722,
     "name": "Jason Zucker",
     "position": "L",
@@ -880,6 +894,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475745.png"
+  },
+  {
+    "id": 8475752,
+    "name": "Tyler Pitlick",
+    "position": "C",
+    "jerseyNumber": 19,
+    "currentTeam": "MIN",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": 2010,
+    "draftTeam": "EDM",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8475752.png"
   },
   {
     "id": 8475753,
@@ -2856,20 +2884,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477541.png"
   },
   {
-    "id": 8477573,
-    "name": "Nathan Walker",
-    "position": "L",
-    "jerseyNumber": 26,
-    "currentTeam": "STL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2014,
-    "draftTeam": "WSH",
-    "nationality": "GBR",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8477573.png"
-  },
-  {
     "id": 8477810,
     "name": "Joel Hanley",
     "position": "D",
@@ -3456,6 +3470,20 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8478109.png"
+  },
+  {
+    "id": 8478115,
+    "name": "Pierre Engvall",
+    "position": "L",
+    "jerseyNumber": 18,
+    "currentTeam": "NYI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2014,
+    "draftTeam": "TOR",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8478115.png"
   },
   {
     "id": 8478133,
@@ -4996,20 +5024,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8479576.png"
-  },
-  {
-    "id": 8479591,
-    "name": "Michael Eyssimont",
-    "position": "C",
-    "jerseyNumber": 81,
-    "currentTeam": "BOS",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2016,
-    "draftTeam": "LAK",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8479591.png"
   },
   {
     "id": 8479619,
@@ -8260,6 +8274,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482201.png"
   },
   {
+    "id": 8482213,
+    "name": "Riley Duran",
+    "position": "C",
+    "jerseyNumber": 62,
+    "currentTeam": "BOS",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2020,
+    "draftTeam": "BOS",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482213.png"
+  },
+  {
     "id": 8482221,
     "name": "Devon Levi",
     "position": "G",
@@ -9436,6 +9464,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8483466.png"
   },
   {
+    "id": 8483467,
+    "name": "Kirill Kudryavtsev",
+    "position": "D",
+    "jerseyNumber": 59,
+    "currentTeam": "VAN",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": 2022,
+    "draftTeam": "VAN",
+    "nationality": "RUS",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483467.png"
+  },
+  {
     "id": 8483468,
     "name": "Jiri Kulich",
     "position": "C",
@@ -10064,20 +10106,6 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8483787.png"
-  },
-  {
-    "id": 8483808,
-    "name": "Andrei Kuzmenko",
-    "position": "L",
-    "jerseyNumber": 62,
-    "currentTeam": "PIT",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "RUS",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483808.png"
   },
   {
     "id": 8483833,
