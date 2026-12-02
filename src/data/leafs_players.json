@@ -14434,20 +14434,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20242025/TOR/8482130.png"
   },
   {
-    "id": 8482153,
-    "name": "Brendan Brisson",
-    "position": "C",
-    "jerseyNumber": 90,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2020,
-    "draftTeam": "VGK",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482153.png"
-  },
-  {
     "id": 8482158,
     "name": "Topi Niemela",
     "position": "D",
@@ -14536,14 +14522,14 @@
     "name": "Artur Akhtyamov",
     "position": "G",
     "jerseyNumber": 70,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
+    "currentTeam": "Retired / Inactive",
+    "division": null,
+    "conference": null,
     "draftYear": 2020,
     "draftTeam": "TOR",
     "nationality": "RUS",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482515.png"
+    "isActive": false,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20242025/TOR/8482515.png"
   },
   {
     "id": 8482634,
@@ -14684,20 +14670,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484158.png"
-  },
-  {
-    "id": 8484287,
-    "name": "Cole McWard",
-    "position": "D",
-    "jerseyNumber": 82,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484287.png"
   },
   {
     "id": 8484901,

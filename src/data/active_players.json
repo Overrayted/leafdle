@@ -8078,20 +8078,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482149.png"
   },
   {
-    "id": 8482153,
-    "name": "Brendan Brisson",
-    "position": "C",
-    "jerseyNumber": 90,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2020,
-    "draftTeam": "VGK",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482153.png"
-  },
-  {
     "id": 8482155,
     "name": "Alex Laferriere",
     "position": "R",
@@ -8482,20 +8468,6 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482511.png"
-  },
-  {
-    "id": 8482515,
-    "name": "Artur Akhtyamov",
-    "position": "G",
-    "jerseyNumber": 70,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2020,
-    "draftTeam": "TOR",
-    "nationality": "RUS",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482515.png"
   },
   {
     "id": 8482516,
@@ -9338,6 +9310,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8483436.png"
   },
   {
+    "id": 8483442,
+    "name": "Jagger Firkus",
+    "position": "R",
+    "jerseyNumber": 57,
+    "currentTeam": "SEA",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": 2022,
+    "draftTeam": "SEA",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483442.png"
+  },
+  {
     "id": 8483445,
     "name": "Cutter Gauthier",
     "position": "L",
@@ -9644,6 +9630,20 @@
     "nationality": "SVK",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483495.png"
+  },
+  {
+    "id": 8483497,
+    "name": "Jani Nyman",
+    "position": "R",
+    "jerseyNumber": 38,
+    "currentTeam": "SEA",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": 2022,
+    "draftTeam": "SEA",
+    "nationality": "FIN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483497.png"
   },
   {
     "id": 8483499,
@@ -10484,20 +10484,6 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484262.png"
-  },
-  {
-    "id": 8484287,
-    "name": "Cole McWard",
-    "position": "D",
-    "jerseyNumber": 82,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484287.png"
   },
   {
     "id": 8484304,
