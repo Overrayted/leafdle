@@ -13934,14 +13934,14 @@
     "name": "Alex Nylander",
     "position": "L",
     "jerseyNumber": 92,
-    "currentTeam": "Retired / Inactive",
-    "division": null,
-    "conference": null,
+    "currentTeam": "CGY",
+    "division": "Pacific",
+    "conference": "Western",
     "draftYear": 2016,
     "draftTeam": "BUF",
     "nationality": "CAN",
-    "isActive": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20242025/TOR/8479423.png"
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8479423.png"
   },
   {
     "id": 8479442,
@@ -14396,14 +14396,14 @@
     "name": "Nick Abruzzese",
     "position": "C",
     "jerseyNumber": 26,
-    "currentTeam": "TBL",
-    "division": "Atlantic",
-    "conference": "Eastern",
+    "currentTeam": "Retired / Inactive",
+    "division": null,
+    "conference": null,
     "draftYear": 2019,
     "draftTeam": "TOR",
     "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481720.png"
+    "isActive": false,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20242025/TOR/8481720.png"
   },
   {
     "id": 8482126,

@@ -2296,6 +2296,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477220.png"
   },
   {
+    "id": 8477320,
+    "name": "Anton Blidh",
+    "position": "L",
+    "jerseyNumber": 25,
+    "currentTeam": "NYR",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2013,
+    "draftTeam": "BOS",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477320.png"
+  },
+  {
     "id": 8477335,
     "name": "Kyle Burroughs",
     "position": "D",
@@ -4914,6 +4928,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8479420.png"
   },
   {
+    "id": 8479423,
+    "name": "Alex Nylander",
+    "position": "L",
+    "jerseyNumber": 93,
+    "currentTeam": "CGY",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": 2016,
+    "draftTeam": "BUF",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8479423.png"
+  },
+  {
     "id": 8479425,
     "name": "Filip Hronek",
     "position": "D",
@@ -7462,20 +7490,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481719.png"
   },
   {
-    "id": 8481720,
-    "name": "Nick Abruzzese",
-    "position": "C",
-    "jerseyNumber": 80,
-    "currentTeam": "TBL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2019,
-    "draftTeam": "TOR",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481720.png"
-  },
-  {
     "id": 8481721,
     "name": "Arseny Gritsyuk",
     "position": "R",
@@ -7950,6 +7964,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482124.png"
+  },
+  {
+    "id": 8482125,
+    "name": "Alexander Holtz",
+    "position": "R",
+    "jerseyNumber": 10,
+    "currentTeam": "VGK",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": 2020,
+    "draftTeam": "NJD",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8482125.png"
   },
   {
     "id": 8482137,
@@ -9128,6 +9156,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482982.png"
   },
   {
+    "id": 8482993,
+    "name": "Avery Hayes",
+    "position": "R",
+    "jerseyNumber": 85,
+    "currentTeam": "PIT",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482993.png"
+  },
+  {
     "id": 8483017,
     "name": "Frederic Brunet",
     "position": "D",
@@ -9660,20 +9702,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483510.png"
   },
   {
-    "id": 8483512,
-    "name": "Matt Savoie",
-    "position": "C",
-    "jerseyNumber": 22,
-    "currentTeam": "EDM",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2022,
-    "draftTeam": "BUF",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8483512.png"
-  },
-  {
     "id": 8483513,
     "name": "Reid Schaefer",
     "position": "L",
@@ -10050,6 +10078,20 @@
     "nationality": "LVA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8483771.png"
+  },
+  {
+    "id": 8483787,
+    "name": "Cole Knuble",
+    "position": "R",
+    "jerseyNumber": 54,
+    "currentTeam": "PHI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2023,
+    "draftTeam": "PHI",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8483787.png"
   },
   {
     "id": 8483833,
@@ -10932,20 +10974,6 @@
     "nationality": "BLR",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484999.png"
-  },
-  {
-    "id": 8485010,
-    "name": "Gregor Biber",
-    "position": "D",
-    "jerseyNumber": 94,
-    "currentTeam": "UTA",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2024,
-    "draftTeam": "UTA",
-    "nationality": "AUT",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8485010.png"
   },
   {
     "id": 8485366,
