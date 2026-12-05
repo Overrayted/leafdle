@@ -1011,15 +1011,15 @@
     "id": 8475799,
     "name": "Nino Niederreiter",
     "position": "R",
-    "jerseyNumber": 62,
-    "currentTeam": "WPG",
+    "jerseyNumber": 28,
+    "currentTeam": "NSH",
     "division": "Central",
     "conference": "Western",
     "draftYear": 2010,
     "draftTeam": "NYI",
     "nationality": "CHE",
     "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8475799.png"
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8475799.png"
   },
   {
     "id": 8475809,
@@ -5768,20 +5768,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8480193.png"
   },
   {
-    "id": 8480196,
-    "name": "Jacob Bryson",
-    "position": "D",
-    "jerseyNumber": 78,
-    "currentTeam": "DET",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2017,
-    "draftTeam": "BUF",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8480196.png"
-  },
-  {
     "id": 8480208,
     "name": "Drake Batherson",
     "position": "R",
@@ -6429,15 +6415,15 @@
     "id": 8480950,
     "name": "Ilya Lyubushkin",
     "position": "D",
-    "jerseyNumber": 46,
-    "currentTeam": "NSH",
+    "jerseyNumber": null,
+    "currentTeam": "WPG",
     "division": "Central",
     "conference": "Western",
     "draftYear": null,
     "draftTeam": "N/A",
     "nationality": "RUS",
     "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8480950.png"
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480950.png"
   },
   {
     "id": 8480980,
@@ -7194,6 +7180,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481582.png"
+  },
+  {
+    "id": 8481592,
+    "name": "Jakob Pelletier",
+    "position": "L",
+    "jerseyNumber": 22,
+    "currentTeam": "TBL",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2019,
+    "draftTeam": "CGY",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481592.png"
   },
   {
     "id": 8481593,
@@ -8568,6 +8568,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8482661.png"
   },
   {
+    "id": 8482663,
+    "name": "Dylan Duke",
+    "position": "L",
+    "jerseyNumber": 53,
+    "currentTeam": "TBL",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2021,
+    "draftTeam": "TBL",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482663.png"
+  },
+  {
     "id": 8482665,
     "name": "Matty Beniers",
     "position": "C",
@@ -8916,6 +8930,20 @@
     "nationality": "FIN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482758.png"
+  },
+  {
+    "id": 8482759,
+    "name": "Viljami Marjala",
+    "position": "L",
+    "jerseyNumber": 57,
+    "currentTeam": "EDM",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": 2021,
+    "draftTeam": "BUF",
+    "nationality": "FIN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482759.png"
   },
   {
     "id": 8482765,
@@ -10248,6 +10276,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484158.png"
   },
   {
+    "id": 8484160,
+    "name": "Nate Danielson",
+    "position": "C",
+    "jerseyNumber": 29,
+    "currentTeam": "DET",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2023,
+    "draftTeam": "DET",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484160.png"
+  },
+  {
     "id": 8484164,
     "name": "Dalibor Dvorsky",
     "position": "R",
@@ -10612,20 +10654,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8484406.png"
   },
   {
-    "id": 8484421,
-    "name": "Eric Pohlkamp",
-    "position": "D",
-    "jerseyNumber": 48,
-    "currentTeam": "SJS",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2023,
-    "draftTeam": "SJS",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484421.png"
-  },
-  {
     "id": 8484471,
     "name": "Emmitt Finnie",
     "position": "C",
@@ -10962,6 +10990,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484994.png"
   },
   {
+    "id": 8484996,
+    "name": "Ilya Nabokov",
+    "position": "G",
+    "jerseyNumber": 30,
+    "currentTeam": "COL",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": 2024,
+    "draftTeam": "COL",
+    "nationality": "RUS",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484996.png"
+  },
+  {
     "id": 8484999,
     "name": "Ilya Protas",
     "position": "L",
@@ -10988,20 +11030,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8485366.png"
-  },
-  {
-    "id": 8485383,
-    "name": "Jake O'Brien",
-    "position": "C",
-    "jerseyNumber": 44,
-    "currentTeam": "SEA",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2025,
-    "draftTeam": "SEA",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8485383.png"
   },
   {
     "id": 8485388,
