@@ -2296,20 +2296,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477220.png"
   },
   {
-    "id": 8477320,
-    "name": "Anton Blidh",
-    "position": "L",
-    "jerseyNumber": 25,
-    "currentTeam": "NYR",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": 2013,
-    "draftTeam": "BOS",
-    "nationality": "SWE",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477320.png"
-  },
-  {
     "id": 8477335,
     "name": "Kyle Burroughs",
     "position": "D",
@@ -3932,6 +3918,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8478450.png"
+  },
+  {
+    "id": 8478452,
+    "name": "Caleb Jones",
+    "position": "D",
+    "jerseyNumber": null,
+    "currentTeam": "BUF",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2015,
+    "draftTeam": "EDM",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8478452.png"
   },
   {
     "id": 8478454,
@@ -7546,6 +7546,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8481732.png"
   },
   {
+    "id": 8481743,
+    "name": "Marc Del Gaizo",
+    "position": "D",
+    "jerseyNumber": 27,
+    "currentTeam": "NYR",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2019,
+    "draftTeam": "NSH",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481743.png"
+  },
+  {
     "id": 8481754,
     "name": "Nikita Nesterenko",
     "position": "C",
@@ -7966,20 +7980,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482124.png"
   },
   {
-    "id": 8482125,
-    "name": "Alexander Holtz",
-    "position": "R",
-    "jerseyNumber": 10,
-    "currentTeam": "VGK",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2020,
-    "draftTeam": "NJD",
-    "nationality": "SWE",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8482125.png"
-  },
-  {
     "id": 8482137,
     "name": "Yaroslav Askarov",
     "position": "G",
@@ -8244,20 +8244,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482201.png"
-  },
-  {
-    "id": 8482213,
-    "name": "Riley Duran",
-    "position": "C",
-    "jerseyNumber": 62,
-    "currentTeam": "BOS",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2020,
-    "draftTeam": "BOS",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482213.png"
   },
   {
     "id": 8482221,
@@ -8566,20 +8552,6 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8482661.png"
-  },
-  {
-    "id": 8482663,
-    "name": "Dylan Duke",
-    "position": "L",
-    "jerseyNumber": 53,
-    "currentTeam": "TBL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2021,
-    "draftTeam": "TBL",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482663.png"
   },
   {
     "id": 8482665,
@@ -8986,6 +8958,20 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482775.png"
+  },
+  {
+    "id": 8482783,
+    "name": "Aleksei Kolosov",
+    "position": "G",
+    "jerseyNumber": 35,
+    "currentTeam": "PHI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2021,
+    "draftTeam": "PHI",
+    "nationality": "BLR",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482783.png"
   },
   {
     "id": 8482802,
