@@ -924,6 +924,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8475764.png"
   },
   {
+    "id": 8475765,
+    "name": "Vladimir Tarasenko",
+    "position": "R",
+    "jerseyNumber": 91,
+    "currentTeam": "NYR",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2010,
+    "draftTeam": "STL",
+    "nationality": "RUS",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475765.png"
+  },
+  {
     "id": 8475768,
     "name": "Jaden Schwartz",
     "position": "L",
@@ -1160,20 +1174,6 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8476312.png"
-  },
-  {
-    "id": 8476316,
-    "name": "Laurent Brossoit",
-    "position": "G",
-    "jerseyNumber": 31,
-    "currentTeam": "ANA",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2011,
-    "draftTeam": "CGY",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8476316.png"
   },
   {
     "id": 8476331,
@@ -3209,15 +3209,15 @@
     "id": 8477971,
     "name": "Andreas Englund",
     "position": "D",
-    "jerseyNumber": 24,
-    "currentTeam": "DET",
-    "division": "Atlantic",
-    "conference": "Eastern",
+    "jerseyNumber": 8,
+    "currentTeam": "CGY",
+    "division": "Pacific",
+    "conference": "Western",
     "draftYear": 2014,
     "draftTeam": "OTT",
     "nationality": "SWE",
     "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477971.png"
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8477971.png"
   },
   {
     "id": 8477986,
@@ -4718,6 +4718,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8479361.png"
   },
   {
+    "id": 8479362,
+    "name": "Riley Tufte",
+    "position": "L",
+    "jerseyNumber": 10,
+    "currentTeam": "NJD",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2016,
+    "draftTeam": "DAL",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8479362.png"
+  },
+  {
     "id": 8479365,
     "name": "Trent Frederic",
     "position": "C",
@@ -5712,6 +5726,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480145.png"
   },
   {
+    "id": 8480157,
+    "name": "Calle Rosen",
+    "position": "D",
+    "jerseyNumber": 43,
+    "currentTeam": "STL",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8480157.png"
+  },
+  {
     "id": 8480185,
     "name": "Eetu Luostarinen",
     "position": "C",
@@ -6410,20 +6438,6 @@
     "nationality": "FIN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480947.png"
-  },
-  {
-    "id": 8480950,
-    "name": "Ilya Lyubushkin",
-    "position": "D",
-    "jerseyNumber": null,
-    "currentTeam": "WPG",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "RUS",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480950.png"
   },
   {
     "id": 8480980,
@@ -7630,6 +7644,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482062.png"
   },
   {
+    "id": 8482067,
+    "name": "Connor Mackey",
+    "position": "D",
+    "jerseyNumber": 15,
+    "currentTeam": "CHI",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482067.png"
+  },
+  {
     "id": 8482070,
     "name": "Mitchell Chaffee",
     "position": "R",
@@ -8638,20 +8666,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482684.png"
   },
   {
-    "id": 8482691,
-    "name": "Aatu Räty",
-    "position": "C",
-    "jerseyNumber": 26,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2021,
-    "draftTeam": "NYI",
-    "nationality": "FIN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482691.png"
-  },
-  {
     "id": 8482699,
     "name": "Dylan Guenther",
     "position": "R",
@@ -8916,6 +8930,20 @@
     "nationality": "FIN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482759.png"
+  },
+  {
+    "id": 8482762,
+    "name": "Simon Edvinsson",
+    "position": "D",
+    "jerseyNumber": 77,
+    "currentTeam": "DET",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2021,
+    "draftTeam": "DET",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482762.png"
   },
   {
     "id": 8482765,
@@ -10136,6 +10164,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8483890.png"
   },
   {
+    "id": 8483930,
+    "name": "Ivan Ivan",
+    "position": "C",
+    "jerseyNumber": 49,
+    "currentTeam": "BOS",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CZE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8483930.png"
+  },
+  {
     "id": 8484136,
     "name": "Max Sasson",
     "position": "C",
@@ -10274,20 +10316,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484160.png"
-  },
-  {
-    "id": 8484164,
-    "name": "Dalibor Dvorsky",
-    "position": "R",
-    "jerseyNumber": 15,
-    "currentTeam": "STL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2023,
-    "draftTeam": "STL",
-    "nationality": "SVK",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8484164.png"
   },
   {
     "id": 8484166,
@@ -10500,18 +10528,18 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484258.png"
   },
   {
-    "id": 8484262,
-    "name": "Travis Mitchell",
+    "id": 8484287,
+    "name": "Cole McWard",
     "position": "D",
-    "jerseyNumber": 34,
-    "currentTeam": "ANA",
-    "division": "Pacific",
-    "conference": "Western",
+    "jerseyNumber": 82,
+    "currentTeam": "TOR",
+    "division": "Atlantic",
+    "conference": "Eastern",
     "draftYear": null,
     "draftTeam": "N/A",
     "nationality": "USA",
     "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484262.png"
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484287.png"
   },
   {
     "id": 8484304,
@@ -10540,6 +10568,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484305.png"
+  },
+  {
+    "id": 8484310,
+    "name": "Tristan Allard",
+    "position": "L",
+    "jerseyNumber": 13,
+    "currentTeam": "TBL",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8484310.png"
   },
   {
     "id": 8484321,
@@ -10708,20 +10750,6 @@
     "nationality": "BLR",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484783.png"
-  },
-  {
-    "id": 8484790,
-    "name": "Adam Jiricek",
-    "position": "D",
-    "jerseyNumber": 36,
-    "currentTeam": "STL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2024,
-    "draftTeam": "STL",
-    "nationality": "CZE",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8484790.png"
   },
   {
     "id": 8484794,
@@ -11018,6 +11046,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8485366.png"
   },
   {
+    "id": 8485385,
+    "name": "Braeden Cootes",
+    "position": "C",
+    "jerseyNumber": 86,
+    "currentTeam": "VAN",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": 2025,
+    "draftTeam": "VAN",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8485385.png"
+  },
+  {
     "id": 8485388,
     "name": "Victor Eklund",
     "position": "R",
@@ -11058,20 +11100,6 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8485395.png"
-  },
-  {
-    "id": 8485400,
-    "name": "Roger McQueen",
-    "position": "C",
-    "jerseyNumber": 95,
-    "currentTeam": "ANA",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2025,
-    "draftTeam": "ANA",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8485400.png"
   },
   {
     "id": 8485402,
