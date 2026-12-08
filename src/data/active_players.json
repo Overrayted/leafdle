@@ -742,6 +742,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8475343.png"
   },
   {
+    "id": 8475413,
+    "name": "Justin Dowling",
+    "position": "C",
+    "jerseyNumber": 37,
+    "currentTeam": "NYR",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475413.png"
+  },
+  {
     "id": 8475455,
     "name": "Brenden Dillon",
     "position": "D",
@@ -1482,20 +1496,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8476458.png"
-  },
-  {
-    "id": 8476459,
-    "name": "Mika Zibanejad",
-    "position": "C",
-    "jerseyNumber": 93,
-    "currentTeam": "NYR",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": 2011,
-    "draftTeam": "OTT",
-    "nationality": "SWE",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png"
   },
   {
     "id": 8476460,
@@ -2294,6 +2294,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477220.png"
+  },
+  {
+    "id": 8477320,
+    "name": "Anton Blidh",
+    "position": "L",
+    "jerseyNumber": 25,
+    "currentTeam": "NYR",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2013,
+    "draftTeam": "BOS",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477320.png"
   },
   {
     "id": 8477335,
@@ -5040,6 +5054,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8479576.png"
   },
   {
+    "id": 8479580,
+    "name": "Dylan Gambrell",
+    "position": "C",
+    "jerseyNumber": 23,
+    "currentTeam": "MIN",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": 2016,
+    "draftTeam": "SJS",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8479580.png"
+  },
+  {
     "id": 8479619,
     "name": "Michael Carcone",
     "position": "L",
@@ -7392,20 +7420,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8481641.png"
   },
   {
-    "id": 8481655,
-    "name": "Cole Schwindt",
-    "position": "R",
-    "jerseyNumber": 79,
-    "currentTeam": "FLA",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2019,
-    "draftTeam": "FLA",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8481655.png"
-  },
-  {
     "id": 8481656,
     "name": "Aliaksei Protas",
     "position": "L",
@@ -7558,20 +7572,6 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8481732.png"
-  },
-  {
-    "id": 8481743,
-    "name": "Marc Del Gaizo",
-    "position": "D",
-    "jerseyNumber": 27,
-    "currentTeam": "NYR",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": 2019,
-    "draftTeam": "NSH",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481743.png"
   },
   {
     "id": 8481754,
@@ -9660,20 +9660,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483495.png"
   },
   {
-    "id": 8483497,
-    "name": "Jani Nyman",
-    "position": "R",
-    "jerseyNumber": 38,
-    "currentTeam": "SEA",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2022,
-    "draftTeam": "SEA",
-    "nationality": "FIN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483497.png"
-  },
-  {
     "id": 8483499,
     "name": "Liam Ohgren",
     "position": "L",
@@ -10416,20 +10402,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8484220.png"
   },
   {
-    "id": 8484221,
-    "name": "Calum Ritchie",
-    "position": "C",
-    "jerseyNumber": 64,
-    "currentTeam": "NYI",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": 2023,
-    "draftTeam": "COL",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8484221.png"
-  },
-  {
     "id": 8484227,
     "name": "Will Smith",
     "position": "C",
@@ -10470,6 +10442,20 @@
     "nationality": "RUS",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484234.png"
+  },
+  {
+    "id": 8484236,
+    "name": "Carey Terrance",
+    "position": "C",
+    "jerseyNumber": 62,
+    "currentTeam": "NYR",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2023,
+    "draftTeam": "ANA",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8484236.png"
   },
   {
     "id": 8484240,
@@ -10570,20 +10556,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484305.png"
   },
   {
-    "id": 8484310,
-    "name": "Tristan Allard",
-    "position": "L",
-    "jerseyNumber": 13,
-    "currentTeam": "TBL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8484310.png"
-  },
-  {
     "id": 8484321,
     "name": "Nikolas Matinpalo",
     "position": "D",
@@ -10682,6 +10654,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8484406.png"
   },
   {
+    "id": 8484464,
+    "name": "Noah Chadwick",
+    "position": "D",
+    "jerseyNumber": 58,
+    "currentTeam": "TOR",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2023,
+    "draftTeam": "TOR",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484464.png"
+  },
+  {
     "id": 8484471,
     "name": "Emmitt Finnie",
     "position": "C",
@@ -10694,6 +10680,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484471.png"
+  },
+  {
+    "id": 8484759,
+    "name": "Carter Yakemchuk",
+    "position": "D",
+    "jerseyNumber": 26,
+    "currentTeam": "OTT",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2024,
+    "draftTeam": "OTT",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8484759.png"
   },
   {
     "id": 8484762,
@@ -11142,6 +11142,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485414.png"
+  },
+  {
+    "id": 8485467,
+    "name": "Luke Haymes",
+    "position": "C",
+    "jerseyNumber": 37,
+    "currentTeam": "TOR",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8485467.png"
   },
   {
     "id": 8485468,
