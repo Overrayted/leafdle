@@ -882,20 +882,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475745.png"
   },
   {
-    "id": 8475752,
-    "name": "Tyler Pitlick",
-    "position": "C",
-    "jerseyNumber": 19,
-    "currentTeam": "MIN",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2010,
-    "draftTeam": "EDM",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8475752.png"
-  },
-  {
     "id": 8475753,
     "name": "Justin Faulk",
     "position": "D",
@@ -1496,6 +1482,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8476458.png"
+  },
+  {
+    "id": 8476459,
+    "name": "Mika Zibanejad",
+    "position": "C",
+    "jerseyNumber": 93,
+    "currentTeam": "NYR",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2011,
+    "draftTeam": "OTT",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png"
   },
   {
     "id": 8476460,
@@ -7042,20 +7042,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481546.png"
   },
   {
-    "id": 8481550,
-    "name": "Adam Beckman",
-    "position": "L",
-    "jerseyNumber": 34,
-    "currentTeam": "COL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2019,
-    "draftTeam": "MIN",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8481550.png"
-  },
-  {
     "id": 8481551,
     "name": "Colten Ellis",
     "position": "G",
@@ -8260,6 +8246,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482193.png"
   },
   {
+    "id": 8482194,
+    "name": "Ethan Edwards",
+    "position": "D",
+    "jerseyNumber": 73,
+    "currentTeam": "NJD",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2020,
+    "draftTeam": "NJD",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482194.png"
+  },
+  {
     "id": 8482201,
     "name": "Gage Goncalves",
     "position": "C",
@@ -8496,6 +8496,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482518.png"
+  },
+  {
+    "id": 8482634,
+    "name": "Alex Steeves",
+    "position": "C",
+    "jerseyNumber": 21,
+    "currentTeam": "BOS",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482634.png"
   },
   {
     "id": 8482641,
@@ -9156,20 +9170,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482929.png"
   },
   {
-    "id": 8482953,
-    "name": "Taylor Makar",
-    "position": "L",
-    "jerseyNumber": 16,
-    "currentTeam": "COL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2021,
-    "draftTeam": "COL",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8482953.png"
-  },
-  {
     "id": 8482964,
     "name": "Arber Xhekaj",
     "position": "D",
@@ -9198,20 +9198,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482982.png"
   },
   {
-    "id": 8482993,
-    "name": "Avery Hayes",
-    "position": "R",
-    "jerseyNumber": 85,
-    "currentTeam": "PIT",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482993.png"
-  },
-  {
     "id": 8483017,
     "name": "Frederic Brunet",
     "position": "D",
@@ -9238,6 +9224,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483395.png"
+  },
+  {
+    "id": 8483397,
+    "name": "Marc McLaughlin",
+    "position": "C",
+    "jerseyNumber": 21,
+    "currentTeam": "NJD",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8483397.png"
   },
   {
     "id": 8483398,
@@ -9338,6 +9338,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8483436.png"
   },
   {
+    "id": 8483441,
+    "name": "Quinn Finley",
+    "position": "L",
+    "jerseyNumber": null,
+    "currentTeam": "NYI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2022,
+    "draftTeam": "NYI",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8483441.png"
+  },
+  {
     "id": 8483442,
     "name": "Jagger Firkus",
     "position": "R",
@@ -9392,20 +9406,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8483450.png"
-  },
-  {
-    "id": 8483455,
-    "name": "Isaac Howard",
-    "position": "L",
-    "jerseyNumber": 53,
-    "currentTeam": "EDM",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2022,
-    "draftTeam": "TBL",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8483455.png"
   },
   {
     "id": 8483457,
@@ -10444,18 +10444,18 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484234.png"
   },
   {
-    "id": 8484236,
-    "name": "Carey Terrance",
+    "id": 8484238,
+    "name": "Anton Wahlberg",
     "position": "C",
-    "jerseyNumber": 62,
-    "currentTeam": "NYR",
-    "division": "Metropolitan",
-    "conference": "Eastern",
+    "jerseyNumber": 24,
+    "currentTeam": "ANA",
+    "division": "Pacific",
+    "conference": "Western",
     "draftYear": 2023,
-    "draftTeam": "ANA",
-    "nationality": "USA",
+    "draftTeam": "BUF",
+    "nationality": "SWE",
     "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8484236.png"
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484238.png"
   },
   {
     "id": 8484240,
@@ -10862,6 +10862,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8484829.png"
+  },
+  {
+    "id": 8484834,
+    "name": "Ben Steeves",
+    "position": "L",
+    "jerseyNumber": 68,
+    "currentTeam": "NJD",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8484834.png"
   },
   {
     "id": 8484859,
