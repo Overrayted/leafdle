@@ -742,20 +742,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8475343.png"
   },
   {
-    "id": 8475413,
-    "name": "Justin Dowling",
-    "position": "C",
-    "jerseyNumber": 37,
-    "currentTeam": "NYR",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475413.png"
-  },
-  {
     "id": 8475455,
     "name": "Brenden Dillon",
     "position": "D",
@@ -3766,6 +3752,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8478421.png"
   },
   {
+    "id": 8478424,
+    "name": "Jansen Harkins",
+    "position": "C",
+    "jerseyNumber": 10,
+    "currentTeam": "TBL",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2015,
+    "draftTeam": "WPG",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8478424.png"
+  },
+  {
     "id": 8478427,
     "name": "Sebastian Aho",
     "position": "C",
@@ -3932,20 +3932,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8478450.png"
-  },
-  {
-    "id": 8478452,
-    "name": "Caleb Jones",
-    "position": "D",
-    "jerseyNumber": null,
-    "currentTeam": "BUF",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2015,
-    "draftTeam": "EDM",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8478452.png"
   },
   {
     "id": 8478454,
@@ -4730,20 +4716,6 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8479361.png"
-  },
-  {
-    "id": 8479362,
-    "name": "Riley Tufte",
-    "position": "L",
-    "jerseyNumber": 10,
-    "currentTeam": "NJD",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": 2016,
-    "draftTeam": "DAL",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8479362.png"
   },
   {
     "id": 8479365,
@@ -9324,24 +9296,10 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8483432.png"
   },
   {
-    "id": 8483436,
-    "name": "Artem Duda",
-    "position": "D",
-    "jerseyNumber": 84,
-    "currentTeam": "UTA",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2022,
-    "draftTeam": "ARI",
-    "nationality": "RUS",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8483436.png"
-  },
-  {
     "id": 8483441,
     "name": "Quinn Finley",
     "position": "L",
-    "jerseyNumber": null,
+    "jerseyNumber": 12,
     "currentTeam": "NYI",
     "division": "Metropolitan",
     "conference": "Eastern",
@@ -10318,6 +10276,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8484166.png"
   },
   {
+    "id": 8484168,
+    "name": "Oscar Fisker Molgaard",
+    "position": "C",
+    "jerseyNumber": 78,
+    "currentTeam": "SEA",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": 2023,
+    "draftTeam": "SEA",
+    "nationality": "DNK",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484168.png"
+  },
+  {
     "id": 8484170,
     "name": "Jacob Fowler",
     "position": "G",
@@ -10598,20 +10570,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484387.png"
   },
   {
-    "id": 8484388,
-    "name": "Daniil But",
-    "position": "L",
-    "jerseyNumber": 50,
-    "currentTeam": "UTA",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2023,
-    "draftTeam": "ARI",
-    "nationality": "RUS",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8484388.png"
-  },
-  {
     "id": 8484390,
     "name": "Roman Kantserov",
     "position": "R",
@@ -10680,20 +10638,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484471.png"
-  },
-  {
-    "id": 8484759,
-    "name": "Carter Yakemchuk",
-    "position": "D",
-    "jerseyNumber": 26,
-    "currentTeam": "OTT",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": 2024,
-    "draftTeam": "OTT",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8484759.png"
   },
   {
     "id": 8484762,
