@@ -2856,6 +2856,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477541.png"
   },
   {
+    "id": 8477573,
+    "name": "Nathan Walker",
+    "position": "L",
+    "jerseyNumber": 26,
+    "currentTeam": "STL",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": 2014,
+    "draftTeam": "WSH",
+    "nationality": "GBR",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8477573.png"
+  },
+  {
     "id": 8477810,
     "name": "Joel Hanley",
     "position": "D",
@@ -6080,14 +6094,14 @@
     "name": "Ryan McLeod",
     "position": "C",
     "jerseyNumber": 71,
-    "currentTeam": "BUF",
-    "division": "Atlantic",
+    "currentTeam": "NYR",
+    "division": "Metropolitan",
     "conference": "Eastern",
     "draftYear": 2018,
     "draftTeam": "EDM",
     "nationality": "CAN",
     "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8480802.png"
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480802.png"
   },
   {
     "id": 8480803,
@@ -7532,6 +7546,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8481732.png"
   },
   {
+    "id": 8481743,
+    "name": "Marc Del Gaizo",
+    "position": "D",
+    "jerseyNumber": 27,
+    "currentTeam": "NYR",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2019,
+    "draftTeam": "NSH",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481743.png"
+  },
+  {
     "id": 8481754,
     "name": "Nikita Nesterenko",
     "position": "C",
@@ -7633,15 +7661,15 @@
     "id": 8482073,
     "name": "Braden Schneider",
     "position": "D",
-    "jerseyNumber": 4,
-    "currentTeam": "NYR",
-    "division": "Metropolitan",
+    "jerseyNumber": null,
+    "currentTeam": "BUF",
+    "division": "Atlantic",
     "conference": "Eastern",
     "draftYear": 2020,
     "draftTeam": "NYR",
     "nationality": "CAN",
     "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482073.png"
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8482073.png"
   },
   {
     "id": 8482076,
@@ -8459,7 +8487,7 @@
     "id": 8482518,
     "name": "Lucas Mercuri",
     "position": "C",
-    "jerseyNumber": 75,
+    "jerseyNumber": 11,
     "currentTeam": "TBL",
     "division": "Atlantic",
     "conference": "Eastern",
@@ -10178,20 +10206,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484145.png"
   },
   {
-    "id": 8484148,
-    "name": "Oliver Bonk",
-    "position": "D",
-    "jerseyNumber": 59,
-    "currentTeam": "PHI",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": 2023,
-    "draftTeam": "PHI",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484148.png"
-  },
-  {
     "id": 8484152,
     "name": "Luca Cagnoni",
     "position": "D",
@@ -10638,6 +10652,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484471.png"
+  },
+  {
+    "id": 8484497,
+    "name": "Maros Jedlicka",
+    "position": "C",
+    "jerseyNumber": 55,
+    "currentTeam": "COL",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": 2023,
+    "draftTeam": "COL",
+    "nationality": "SVK",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484497.png"
   },
   {
     "id": 8484762,
@@ -11114,20 +11142,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8485467.png"
-  },
-  {
-    "id": 8485468,
-    "name": "Trey Taylor",
-    "position": "D",
-    "jerseyNumber": 27,
-    "currentTeam": "DAL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8485468.png"
   },
   {
     "id": 8485469,
