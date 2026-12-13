@@ -868,6 +868,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475745.png"
   },
   {
+    "id": 8475752,
+    "name": "Tyler Pitlick",
+    "position": "C",
+    "jerseyNumber": 19,
+    "currentTeam": "MIN",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": 2010,
+    "draftTeam": "EDM",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8475752.png"
+  },
+  {
     "id": 8475753,
     "name": "Justin Faulk",
     "position": "D",
@@ -6412,6 +6426,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480878.png"
   },
   {
+    "id": 8480887,
+    "name": "Jordan Harris",
+    "position": "D",
+    "jerseyNumber": 43,
+    "currentTeam": "BOS",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2018,
+    "draftTeam": "MTL",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8480887.png"
+  },
+  {
     "id": 8480891,
     "name": "Michael Kesselring",
     "position": "D",
@@ -9100,20 +9128,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8482859.png"
   },
   {
-    "id": 8482866,
-    "name": "Ville Ottavainen",
-    "position": "D",
-    "jerseyNumber": 46,
-    "currentTeam": "SEA",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2021,
-    "draftTeam": "SEA",
-    "nationality": "FIN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482866.png"
-  },
-  {
     "id": 8482874,
     "name": "Jacob Melanson",
     "position": "R",
@@ -9896,20 +9910,6 @@
     "nationality": "CZE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483609.png"
-  },
-  {
-    "id": 8483668,
-    "name": "Nikke Kokko",
-    "position": "G",
-    "jerseyNumber": 39,
-    "currentTeam": "SEA",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2022,
-    "draftTeam": "SEA",
-    "nationality": "FIN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483668.png"
   },
   {
     "id": 8483669,
@@ -10808,6 +10808,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8484803.png"
   },
   {
+    "id": 8484805,
+    "name": "Ben Danford",
+    "position": "D",
+    "jerseyNumber": 38,
+    "currentTeam": "TOR",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2024,
+    "draftTeam": "TOR",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484805.png"
+  },
+  {
     "id": 8484806,
     "name": "Sam Dickinson",
     "position": "D",
@@ -11170,6 +11184,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8485512.png"
+  },
+  {
+    "id": 8485545,
+    "name": "Michal Postava",
+    "position": "G",
+    "jerseyNumber": 35,
+    "currentTeam": "DET",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CZE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8485545.png"
   },
   {
     "id": 8485554,

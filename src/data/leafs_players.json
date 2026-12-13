@@ -14686,6 +14686,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484464.png"
   },
   {
+    "id": 8484805,
+    "name": "Ben Danford",
+    "position": "D",
+    "jerseyNumber": 38,
+    "currentTeam": "TOR",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2024,
+    "draftTeam": "TOR",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484805.png"
+  },
+  {
     "id": 8484901,
     "name": "Jacob Quillan",
     "position": "C",
