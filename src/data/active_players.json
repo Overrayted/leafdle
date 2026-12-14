@@ -868,20 +868,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475745.png"
   },
   {
-    "id": 8475752,
-    "name": "Tyler Pitlick",
-    "position": "C",
-    "jerseyNumber": 19,
-    "currentTeam": "MIN",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2010,
-    "draftTeam": "EDM",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8475752.png"
-  },
-  {
     "id": 8475753,
     "name": "Justin Faulk",
     "position": "D",
@@ -7462,6 +7448,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481692.png"
   },
   {
+    "id": 8481707,
+    "name": "Erik Portillo",
+    "position": "G",
+    "jerseyNumber": 30,
+    "currentTeam": "PHI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2019,
+    "draftTeam": "BUF",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481707.png"
+  },
+  {
     "id": 8481708,
     "name": "Zac Jones",
     "position": "D",
@@ -7656,20 +7656,6 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482062.png"
-  },
-  {
-    "id": 8482067,
-    "name": "Connor Mackey",
-    "position": "D",
-    "jerseyNumber": 15,
-    "currentTeam": "CHI",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482067.png"
   },
   {
     "id": 8482070,
@@ -8498,6 +8484,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482511.png"
   },
   {
+    "id": 8482515,
+    "name": "Artur Akhtyamov",
+    "position": "G",
+    "jerseyNumber": 70,
+    "currentTeam": "TOR",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": 2020,
+    "draftTeam": "TOR",
+    "nationality": "RUS",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482515.png"
+  },
+  {
     "id": 8482516,
     "name": "Matthew Kessel",
     "position": "D",
@@ -9028,20 +9028,6 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482775.png"
-  },
-  {
-    "id": 8482783,
-    "name": "Aleksei Kolosov",
-    "position": "G",
-    "jerseyNumber": 35,
-    "currentTeam": "PHI",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": 2021,
-    "draftTeam": "PHI",
-    "nationality": "BLR",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482783.png"
   },
   {
     "id": 8482802,
@@ -10206,6 +10192,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484145.png"
   },
   {
+    "id": 8484148,
+    "name": "Oliver Bonk",
+    "position": "D",
+    "jerseyNumber": 59,
+    "currentTeam": "PHI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": 2023,
+    "draftTeam": "PHI",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484148.png"
+  },
+  {
     "id": 8484152,
     "name": "Luca Cagnoni",
     "position": "D",
@@ -10654,20 +10654,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484471.png"
   },
   {
-    "id": 8484497,
-    "name": "Maros Jedlicka",
-    "position": "C",
-    "jerseyNumber": 55,
-    "currentTeam": "COL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": 2023,
-    "draftTeam": "COL",
-    "nationality": "SVK",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484497.png"
-  },
-  {
     "id": 8484762,
     "name": "Beckett Sennecke",
     "position": "R",
@@ -11044,20 +11030,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8485366.png"
-  },
-  {
-    "id": 8485385,
-    "name": "Braeden Cootes",
-    "position": "C",
-    "jerseyNumber": 86,
-    "currentTeam": "VAN",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": 2025,
-    "draftTeam": "VAN",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8485385.png"
   },
   {
     "id": 8485388,
