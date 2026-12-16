@@ -13934,14 +13934,14 @@
     "name": "Alex Nylander",
     "position": "L",
     "jerseyNumber": 92,
-    "currentTeam": "CGY",
-    "division": "Pacific",
-    "conference": "Western",
+    "currentTeam": "Retired / Inactive",
+    "division": null,
+    "conference": null,
     "draftYear": null,
     "draftTeam": "N/A",
     "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8479423.png"
+    "isActive": false,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20242025/TOR/8479423.png"
   },
   {
     "id": 8479442,
@@ -14396,14 +14396,14 @@
     "name": "Nick Abruzzese",
     "position": "C",
     "jerseyNumber": 26,
-    "currentTeam": "Retired / Inactive",
-    "division": null,
-    "conference": null,
+    "currentTeam": "TBL",
+    "division": "Atlantic",
+    "conference": "Eastern",
     "draftYear": null,
     "draftTeam": "N/A",
     "nationality": "USA",
-    "isActive": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20242025/TOR/8481720.png"
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481720.png"
   },
   {
     "id": 8482126,
@@ -14522,14 +14522,14 @@
     "name": "Artur Akhtyamov",
     "position": "G",
     "jerseyNumber": 70,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
+    "currentTeam": "Retired / Inactive",
+    "division": null,
+    "conference": null,
     "draftYear": null,
     "draftTeam": "N/A",
     "nationality": "RUS",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482515.png"
+    "isActive": false,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20242025/TOR/8482515.png"
   },
   {
     "id": 8482634,
@@ -14658,34 +14658,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484158.png"
   },
   {
-    "id": 8484287,
-    "name": "Cole McWard",
-    "position": "D",
-    "jerseyNumber": 82,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484287.png"
-  },
-  {
-    "id": 8484464,
-    "name": "Noah Chadwick",
-    "position": "D",
-    "jerseyNumber": 58,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484464.png"
-  },
-  {
     "id": 8484805,
     "name": "Ben Danford",
     "position": "D",
@@ -14718,14 +14690,14 @@
     "name": "Luke Haymes",
     "position": "C",
     "jerseyNumber": 43,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
+    "currentTeam": "Retired / Inactive",
+    "division": null,
+    "conference": null,
     "draftYear": null,
     "draftTeam": "N/A",
     "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8485467.png"
+    "isActive": false,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20252026/TOR/8485467.png"
   },
   {
     "id": 8486067,
