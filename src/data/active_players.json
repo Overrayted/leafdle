@@ -6174,20 +6174,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480830.png"
   },
   {
-    "id": 8480831,
-    "name": "Alec Regula",
-    "position": "D",
-    "jerseyNumber": 75,
-    "currentTeam": "EDM",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8480831.png"
-  },
-  {
     "id": 8480834,
     "name": "Ty Emberson",
     "position": "D",
@@ -7196,20 +7182,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481582.png"
   },
   {
-    "id": 8481592,
-    "name": "Jakob Pelletier",
-    "position": "L",
-    "jerseyNumber": 22,
-    "currentTeam": "TBL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481592.png"
-  },
-  {
     "id": 8481593,
     "name": "Jayden Struble",
     "position": "D",
@@ -7490,20 +7462,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481719.png"
   },
   {
-    "id": 8481720,
-    "name": "Nick Abruzzese",
-    "position": "C",
-    "jerseyNumber": 80,
-    "currentTeam": "TBL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481720.png"
-  },
-  {
     "id": 8481721,
     "name": "Arseny Gritsyuk",
     "position": "R",
@@ -7661,7 +7619,7 @@
     "id": 8482073,
     "name": "Braden Schneider",
     "position": "D",
-    "jerseyNumber": null,
+    "jerseyNumber": 4,
     "currentTeam": "BUF",
     "division": "Atlantic",
     "conference": "Eastern",
@@ -9702,6 +9660,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483510.png"
   },
   {
+    "id": 8483512,
+    "name": "Matt Savoie",
+    "position": "C",
+    "jerseyNumber": 22,
+    "currentTeam": "EDM",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8483512.png"
+  },
+  {
     "id": 8483513,
     "name": "Reid Schaefer",
     "position": "L",
@@ -11212,6 +11184,20 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8486103.png"
+  },
+  {
+    "id": 8486151,
+    "name": "Matthew DiMarsico",
+    "position": "C",
+    "jerseyNumber": 14,
+    "currentTeam": "COL",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8486151.png"
   },
   {
     "id": 8486161,
