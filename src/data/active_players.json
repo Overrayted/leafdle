@@ -5029,7 +5029,7 @@
     "id": 8479638,
     "name": "Justin Brazeau",
     "position": "R",
-    "jerseyNumber": null,
+    "jerseyNumber": 15,
     "currentTeam": "EDM",
     "division": "Pacific",
     "conference": "Western",
@@ -5710,6 +5710,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480145.png"
+  },
+  {
+    "id": 8480157,
+    "name": "Calle Rosen",
+    "position": "D",
+    "jerseyNumber": 43,
+    "currentTeam": "STL",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8480157.png"
   },
   {
     "id": 8480185,
@@ -6972,6 +6986,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481542.png"
   },
   {
+    "id": 8481544,
+    "name": "Mads Sogaard",
+    "position": "G",
+    "jerseyNumber": 30,
+    "currentTeam": "TBL",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "DNK",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481544.png"
+  },
+  {
     "id": 8481546,
     "name": "Cam York",
     "position": "D",
@@ -7054,20 +7082,6 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8481559.png"
-  },
-  {
-    "id": 8481560,
-    "name": "Arthur Kaliyev",
-    "position": "R",
-    "jerseyNumber": 48,
-    "currentTeam": "MIN",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "UZB",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8481560.png"
   },
   {
     "id": 8481563,
@@ -10276,6 +10290,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484197.png"
   },
   {
+    "id": 8484201,
+    "name": "Nico Myatovic",
+    "position": "L",
+    "jerseyNumber": 48,
+    "currentTeam": "ANA",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484201.png"
+  },
+  {
     "id": 8484210,
     "name": "Gabe Perreault",
     "position": "R",
@@ -11142,20 +11170,6 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8486103.png"
-  },
-  {
-    "id": 8486151,
-    "name": "Matthew DiMarsico",
-    "position": "C",
-    "jerseyNumber": 14,
-    "currentTeam": "COL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8486151.png"
   },
   {
     "id": 8486161,
