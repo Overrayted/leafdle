@@ -2856,6 +2856,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477541.png"
   },
   {
+    "id": 8477573,
+    "name": "Nathan Walker",
+    "position": "L",
+    "jerseyNumber": 26,
+    "currentTeam": "STL",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "GBR",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8477573.png"
+  },
+  {
     "id": 8477810,
     "name": "Joel Hanley",
     "position": "D",
@@ -5514,6 +5528,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8480029.png"
+  },
+  {
+    "id": 8480035,
+    "name": "Henri Jokiharju",
+    "position": "D",
+    "jerseyNumber": 20,
+    "currentTeam": "BOS",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "FIN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8480035.png"
   },
   {
     "id": 8480036,
@@ -8456,20 +8484,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482518.png"
   },
   {
-    "id": 8482634,
-    "name": "Alex Steeves",
-    "position": "C",
-    "jerseyNumber": 21,
-    "currentTeam": "BOS",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482634.png"
-  },
-  {
     "id": 8482641,
     "name": "Matt Kiersted",
     "position": "D",
@@ -8902,6 +8916,20 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482762.png"
+  },
+  {
+    "id": 8482763,
+    "name": "Fabian Lysell",
+    "position": "R",
+    "jerseyNumber": 22,
+    "currentTeam": "COL",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8482763.png"
   },
   {
     "id": 8482765,
@@ -10220,20 +10248,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8484166.png"
   },
   {
-    "id": 8484168,
-    "name": "Oscar Fisker Molgaard",
-    "position": "C",
-    "jerseyNumber": 78,
-    "currentTeam": "SEA",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "DNK",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484168.png"
-  },
-  {
     "id": 8484170,
     "name": "Jacob Fowler",
     "position": "G",
@@ -10764,6 +10778,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8484829.png"
+  },
+  {
+    "id": 8484857,
+    "name": "Carter George",
+    "position": "G",
+    "jerseyNumber": 70,
+    "currentTeam": "LAK",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8484857.png"
   },
   {
     "id": 8484859,
