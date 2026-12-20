@@ -2282,20 +2282,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477220.png"
   },
   {
-    "id": 8477320,
-    "name": "Anton Blidh",
-    "position": "L",
-    "jerseyNumber": 25,
-    "currentTeam": "NYR",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "SWE",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477320.png"
-  },
-  {
     "id": 8477335,
     "name": "Kyle Burroughs",
     "position": "D",
@@ -2616,6 +2602,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8477479.png"
+  },
+  {
+    "id": 8477484,
+    "name": "Spencer Martin",
+    "position": "G",
+    "jerseyNumber": null,
+    "currentTeam": "CHI",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8477484.png"
   },
   {
     "id": 8477488,
@@ -3890,20 +3890,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8478445.png"
-  },
-  {
-    "id": 8478446,
-    "name": "Glenn Gawdin",
-    "position": "C",
-    "jerseyNumber": 15,
-    "currentTeam": "NYR",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8478446.png"
   },
   {
     "id": 8478449,
@@ -6398,20 +6384,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480878.png"
   },
   {
-    "id": 8480887,
-    "name": "Jordan Harris",
-    "position": "D",
-    "jerseyNumber": 43,
-    "currentTeam": "BOS",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8480887.png"
-  },
-  {
     "id": 8480891,
     "name": "Michael Kesselring",
     "position": "D",
@@ -6788,6 +6760,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8481219.png"
+  },
+  {
+    "id": 8481237,
+    "name": "Kyle MacLean",
+    "position": "C",
+    "jerseyNumber": 32,
+    "currentTeam": "NYI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8481237.png"
   },
   {
     "id": 8481477,
@@ -7208,6 +7194,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481582.png"
+  },
+  {
+    "id": 8481592,
+    "name": "Jakob Pelletier",
+    "position": "L",
+    "jerseyNumber": 22,
+    "currentTeam": "TBL",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481592.png"
   },
   {
     "id": 8481593,
@@ -8148,20 +8148,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482171.png"
   },
   {
-    "id": 8482172,
-    "name": "Landon Slaggert",
-    "position": "L",
-    "jerseyNumber": 84,
-    "currentTeam": "CHI",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482172.png"
-  },
-  {
     "id": 8482175,
     "name": "JJ Peterka",
     "position": "R",
@@ -8916,20 +8902,6 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482762.png"
-  },
-  {
-    "id": 8482763,
-    "name": "Fabian Lysell",
-    "position": "R",
-    "jerseyNumber": 22,
-    "currentTeam": "COL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "SWE",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8482763.png"
   },
   {
     "id": 8482765,
@@ -9758,20 +9730,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8483525.png"
   },
   {
-    "id": 8483532,
-    "name": "Clay Stevenson",
-    "position": "G",
-    "jerseyNumber": 33,
-    "currentTeam": "WSH",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8483532.png"
-  },
-  {
     "id": 8483546,
     "name": "Marshall Rifai",
     "position": "D",
@@ -9817,15 +9775,15 @@
     "id": 8483565,
     "name": "Nick Blankenburg",
     "position": "D",
-    "jerseyNumber": 3,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
+    "jerseyNumber": null,
+    "currentTeam": "PIT",
+    "division": "Metropolitan",
     "conference": "Eastern",
     "draftYear": null,
     "draftTeam": "N/A",
     "nationality": "USA",
     "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8483565.png"
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483565.png"
   },
   {
     "id": 8483570,
@@ -9868,6 +9826,20 @@
     "nationality": "CZE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483609.png"
+  },
+  {
+    "id": 8483659,
+    "name": "Isaac Poulter",
+    "position": "G",
+    "jerseyNumber": 30,
+    "currentTeam": "WPG",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483659.png"
   },
   {
     "id": 8483669,
@@ -9924,20 +9896,6 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8483679.png"
-  },
-  {
-    "id": 8483686,
-    "name": "Adam Engstrom",
-    "position": "D",
-    "jerseyNumber": 42,
-    "currentTeam": "MTL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "SWE",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483686.png"
   },
   {
     "id": 8483690,
@@ -10262,20 +10220,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8484170.png"
   },
   {
-    "id": 8484177,
-    "name": "Lenni Hameenaho",
-    "position": "R",
-    "jerseyNumber": 29,
-    "currentTeam": "NJD",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "FIN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8484177.png"
-  },
-  {
     "id": 8484186,
     "name": "Ryan Leonard",
     "position": "R",
@@ -10430,20 +10374,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484241.png"
   },
   {
-    "id": 8484242,
-    "name": "Brayden Yager",
-    "position": "C",
-    "jerseyNumber": 29,
-    "currentTeam": "WPG",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8484242.png"
-  },
-  {
     "id": 8484258,
     "name": "Sam Malinski",
     "position": "D",
@@ -10540,20 +10470,6 @@
     "nationality": "RUS",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484390.png"
-  },
-  {
-    "id": 8484403,
-    "name": "Florian Xhekaj",
-    "position": "L",
-    "jerseyNumber": 63,
-    "currentTeam": "MTL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8484403.png"
   },
   {
     "id": 8484406,
@@ -10960,6 +10876,20 @@
     "nationality": "BLR",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484999.png"
+  },
+  {
+    "id": 8485351,
+    "name": "Bill Zonnon",
+    "position": "R",
+    "jerseyNumber": 23,
+    "currentTeam": "PIT",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485351.png"
   },
   {
     "id": 8485366,

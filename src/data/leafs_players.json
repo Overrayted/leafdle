@@ -14602,20 +14602,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8483546.png"
   },
   {
-    "id": 8483565,
-    "name": "Nick Blankenburg",
-    "position": "D",
-    "jerseyNumber": 3,
-    "currentTeam": "TOR",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8483565.png"
-  },
-  {
     "id": 8483710,
     "name": "Dennis Hildeby",
     "position": "G",
