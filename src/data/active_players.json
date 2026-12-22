@@ -6986,20 +6986,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481542.png"
   },
   {
-    "id": 8481544,
-    "name": "Mads Sogaard",
-    "position": "G",
-    "jerseyNumber": 30,
-    "currentTeam": "TBL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "DNK",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481544.png"
-  },
-  {
     "id": 8481546,
     "name": "Cam York",
     "position": "D",
@@ -8316,20 +8302,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482451.png"
   },
   {
-    "id": 8482459,
-    "name": "Tyrel Bauer",
-    "position": "D",
-    "jerseyNumber": 77,
-    "currentTeam": "WPG",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482459.png"
-  },
-  {
     "id": 8482460,
     "name": "Matt Rempe",
     "position": "C",
@@ -9016,6 +8988,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8482859.png"
   },
   {
+    "id": 8482866,
+    "name": "Ville Ottavainen",
+    "position": "D",
+    "jerseyNumber": 46,
+    "currentTeam": "SEA",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "FIN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482866.png"
+  },
+  {
     "id": 8482874,
     "name": "Jacob Melanson",
     "position": "R",
@@ -9168,20 +9154,6 @@
     "nationality": "CHE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8483425.png"
-  },
-  {
-    "id": 8483430,
-    "name": "Ryan Chesley",
-    "position": "D",
-    "jerseyNumber": 41,
-    "currentTeam": "WSH",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8483430.png"
   },
   {
     "id": 8483431,
@@ -10360,6 +10332,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484241.png"
   },
   {
+    "id": 8484255,
+    "name": "Jason Polin",
+    "position": "R",
+    "jerseyNumber": 41,
+    "currentTeam": "BUF",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484255.png"
+  },
+  {
     "id": 8484258,
     "name": "Sam Malinski",
     "position": "D",
@@ -10864,6 +10850,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484999.png"
   },
   {
+    "id": 8485019,
+    "name": "Chase Pietila",
+    "position": "D",
+    "jerseyNumber": 44,
+    "currentTeam": "PIT",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485019.png"
+  },
+  {
     "id": 8485351,
     "name": "Bill Zonnon",
     "position": "R",
@@ -11128,6 +11128,34 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8486130.png"
+  },
+  {
+    "id": 8486136,
+    "name": "Joshua Kotai",
+    "position": "G",
+    "jerseyNumber": 60,
+    "currentTeam": "NYI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8486136.png"
+  },
+  {
+    "id": 8486141,
+    "name": "Lucas Wahlin",
+    "position": "R",
+    "jerseyNumber": null,
+    "currentTeam": "WPG",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8486141.png"
   },
   {
     "id": 8486161,
