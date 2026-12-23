@@ -7168,20 +7168,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481582.png"
   },
   {
-    "id": 8481592,
-    "name": "Jakob Pelletier",
-    "position": "L",
-    "jerseyNumber": 22,
-    "currentTeam": "TBL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481592.png"
-  },
-  {
     "id": 8481593,
     "name": "Jayden Struble",
     "position": "D",
@@ -10262,20 +10248,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8484230.png"
   },
   {
-    "id": 8484231,
-    "name": "Charlie Stramel",
-    "position": "C",
-    "jerseyNumber": 15,
-    "currentTeam": "MIN",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8484231.png"
-  },
-  {
     "id": 8484234,
     "name": "Aydar Suniev",
     "position": "L",
@@ -11142,20 +11114,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8486136.png"
-  },
-  {
-    "id": 8486141,
-    "name": "Lucas Wahlin",
-    "position": "R",
-    "jerseyNumber": null,
-    "currentTeam": "WPG",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8486141.png"
   },
   {
     "id": 8486161,
