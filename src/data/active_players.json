@@ -4816,6 +4816,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479390.png"
   },
   {
+    "id": 8479393,
+    "name": "Noah Gregor",
+    "position": "L",
+    "jerseyNumber": 73,
+    "currentTeam": "WPG",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8479393.png"
+  },
+  {
     "id": 8479394,
     "name": "Carter Hart",
     "position": "G",
@@ -6508,6 +6522,20 @@
     "nationality": "RUS",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8481014.png"
+  },
+  {
+    "id": 8481019,
+    "name": "David Gustafsson",
+    "position": "C",
+    "jerseyNumber": 13,
+    "currentTeam": "PIT",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481019.png"
   },
   {
     "id": 8481020,
@@ -8286,6 +8314,20 @@
     "nationality": "FIN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482451.png"
+  },
+  {
+    "id": 8482459,
+    "name": "Tyrel Bauer",
+    "position": "D",
+    "jerseyNumber": 77,
+    "currentTeam": "WPG",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482459.png"
   },
   {
     "id": 8482460,
