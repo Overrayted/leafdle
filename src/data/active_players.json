@@ -9926,6 +9926,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483711.png"
   },
   {
+    "id": 8483731,
+    "name": "Alex Bump",
+    "position": "L",
+    "jerseyNumber": 20,
+    "currentTeam": "PHI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8483731.png"
+  },
+  {
     "id": 8483733,
     "name": "Nikita Grebenkin",
     "position": "R",
@@ -10682,6 +10696,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8484829.png"
   },
   {
+    "id": 8484834,
+    "name": "Ben Steeves",
+    "position": "L",
+    "jerseyNumber": 68,
+    "currentTeam": "NJD",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8484834.png"
+  },
+  {
     "id": 8484857,
     "name": "Carter George",
     "position": "G",
@@ -10878,6 +10906,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485019.png"
   },
   {
+    "id": 8485138,
+    "name": "Viliam Kmec",
+    "position": "D",
+    "jerseyNumber": 74,
+    "currentTeam": "VGK",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "SVK",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8485138.png"
+  },
+  {
     "id": 8485351,
     "name": "Bill Zonnon",
     "position": "R",
@@ -11016,6 +11058,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8485512.png"
+  },
+  {
+    "id": 8485538,
+    "name": "Simon Zajicek",
+    "position": "G",
+    "jerseyNumber": 85,
+    "currentTeam": "BOS",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CZE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8485538.png"
   },
   {
     "id": 8485545,
