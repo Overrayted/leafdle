@@ -2856,20 +2856,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477541.png"
   },
   {
-    "id": 8477573,
-    "name": "Nathan Walker",
-    "position": "L",
-    "jerseyNumber": 26,
-    "currentTeam": "STL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "GBR",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8477573.png"
-  },
-  {
     "id": 8477810,
     "name": "Joel Hanley",
     "position": "D",
@@ -3274,6 +3260,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8477989.png"
+  },
+  {
+    "id": 8477990,
+    "name": "Brandon Halverson",
+    "position": "G",
+    "jerseyNumber": 33,
+    "currentTeam": "DAL",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8477990.png"
   },
   {
     "id": 8477998,
@@ -5936,6 +5936,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480434.png"
   },
   {
+    "id": 8480441,
+    "name": "Trey Fix-Wolansky",
+    "position": "R",
+    "jerseyNumber": 64,
+    "currentTeam": "VAN",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480441.png"
+  },
+  {
     "id": 8480448,
     "name": "Parker Kelly",
     "position": "C",
@@ -6146,6 +6160,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480817.png"
   },
   {
+    "id": 8480825,
+    "name": "Patrick Giles",
+    "position": "R",
+    "jerseyNumber": 54,
+    "currentTeam": "SJS",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8480825.png"
+  },
+  {
     "id": 8480829,
     "name": "Jesperi Kotkaniemi",
     "position": "C",
@@ -6284,6 +6312,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8480849.png"
+  },
+  {
+    "id": 8480851,
+    "name": "Akil Thomas",
+    "position": "C",
+    "jerseyNumber": 44,
+    "currentTeam": "VAN",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480851.png"
   },
   {
     "id": 8480855,
@@ -7966,6 +8008,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482124.png"
   },
   {
+    "id": 8482132,
+    "name": "Brett Berard",
+    "position": "L",
+    "jerseyNumber": 37,
+    "currentTeam": "MTL",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482132.png"
+  },
+  {
     "id": 8482137,
     "name": "Yaroslav Askarov",
     "position": "G",
@@ -8918,20 +8974,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482775.png"
   },
   {
-    "id": 8482783,
-    "name": "Aleksei Kolosov",
-    "position": "G",
-    "jerseyNumber": 35,
-    "currentTeam": "PHI",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "BLR",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482783.png"
-  },
-  {
     "id": 8482802,
     "name": "Carter Mazur",
     "position": "L",
@@ -9070,6 +9112,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8482896.png"
+  },
+  {
+    "id": 8482922,
+    "name": "Kirill Kirsanov",
+    "position": "D",
+    "jerseyNumber": 78,
+    "currentTeam": "LAK",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "RUS",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482922.png"
   },
   {
     "id": 8482929,
@@ -9406,6 +9462,20 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483476.png"
+  },
+  {
+    "id": 8483478,
+    "name": "Rieger Lorenz",
+    "position": "L",
+    "jerseyNumber": 61,
+    "currentTeam": "MIN",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8483478.png"
   },
   {
     "id": 8483481,
@@ -9798,20 +9868,6 @@
     "nationality": "CZE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483609.png"
-  },
-  {
-    "id": 8483669,
-    "name": "Adam Sykora",
-    "position": "L",
-    "jerseyNumber": 38,
-    "currentTeam": "NYR",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "SVK",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8483669.png"
   },
   {
     "id": 8483676,
@@ -11063,7 +11119,7 @@
     "id": 8485538,
     "name": "Simon Zajicek",
     "position": "G",
-    "jerseyNumber": 85,
+    "jerseyNumber": 34,
     "currentTeam": "BOS",
     "division": "Atlantic",
     "conference": "Eastern",
@@ -11198,20 +11254,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8486130.png"
-  },
-  {
-    "id": 8486136,
-    "name": "Joshua Kotai",
-    "position": "G",
-    "jerseyNumber": 60,
-    "currentTeam": "NYI",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8486136.png"
   },
   {
     "id": 8486161,
