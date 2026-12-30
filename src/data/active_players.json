@@ -3276,20 +3276,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8477989.png"
   },
   {
-    "id": 8477990,
-    "name": "Brandon Halverson",
-    "position": "G",
-    "jerseyNumber": 33,
-    "currentTeam": "DAL",
-    "division": "Central",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8477990.png"
-  },
-  {
     "id": 8477998,
     "name": "Warren Foegele",
     "position": "L",
@@ -8904,20 +8890,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8482745.png"
   },
   {
-    "id": 8482747,
-    "name": "Brennan Othmann",
-    "position": "L",
-    "jerseyNumber": 78,
-    "currentTeam": "CGY",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8482747.png"
-  },
-  {
     "id": 8482751,
     "name": "Ryan Winterton",
     "position": "C",
@@ -9378,6 +9350,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483457.png"
+  },
+  {
+    "id": 8483459,
+    "name": "Dylan James",
+    "position": "L",
+    "jerseyNumber": 70,
+    "currentTeam": "DET",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8483459.png"
   },
   {
     "id": 8483460,
@@ -10038,6 +10024,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8483733.png"
   },
   {
+    "id": 8483752,
+    "name": "Dominic James",
+    "position": "C",
+    "jerseyNumber": 17,
+    "currentTeam": "TBL",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8483752.png"
+  },
+  {
     "id": 8483766,
     "name": "David Spacek",
     "position": "D",
@@ -10596,20 +10596,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484471.png"
-  },
-  {
-    "id": 8484759,
-    "name": "Carter Yakemchuk",
-    "position": "D",
-    "jerseyNumber": 26,
-    "currentTeam": "OTT",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8484759.png"
   },
   {
     "id": 8484762,
