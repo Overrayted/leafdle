@@ -1400,20 +1400,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8476448.png"
   },
   {
-    "id": 8476453,
-    "name": "Nikita Kucherov",
-    "position": "R",
-    "jerseyNumber": 86,
-    "currentTeam": "TBL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "RUS",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8476453.png"
-  },
-  {
     "id": 8476454,
     "name": "Ryan Nugent-Hopkins",
     "position": "C",
@@ -4716,20 +4702,6 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8479365.png"
-  },
-  {
-    "id": 8479368,
-    "name": "Max Jones",
-    "position": "L",
-    "jerseyNumber": 46,
-    "currentTeam": "EDM",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8479368.png"
   },
   {
     "id": 8479369,
@@ -8274,6 +8246,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482193.png"
   },
   {
+    "id": 8482194,
+    "name": "Ethan Edwards",
+    "position": "D",
+    "jerseyNumber": 73,
+    "currentTeam": "NJD",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482194.png"
+  },
+  {
     "id": 8482201,
     "name": "Gage Goncalves",
     "position": "C",
@@ -9476,6 +9462,20 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483476.png"
+  },
+  {
+    "id": 8483478,
+    "name": "Rieger Lorenz",
+    "position": "L",
+    "jerseyNumber": 61,
+    "currentTeam": "MIN",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8483478.png"
   },
   {
     "id": 8483481,
@@ -10960,6 +10960,20 @@
     "nationality": "BLR",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484999.png"
+  },
+  {
+    "id": 8485012,
+    "name": "Kirill Zarubin",
+    "position": "G",
+    "jerseyNumber": 40,
+    "currentTeam": "CGY",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "RUS",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8485012.png"
   },
   {
     "id": 8485138,
