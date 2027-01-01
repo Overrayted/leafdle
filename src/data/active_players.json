@@ -1358,20 +1358,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8476432.png"
   },
   {
-    "id": 8476434,
-    "name": "John Gibson",
-    "position": "G",
-    "jerseyNumber": 36,
-    "currentTeam": "DET",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8476434.png"
-  },
-  {
     "id": 8476441,
     "name": "Joel Edmundson",
     "position": "D",
@@ -2322,6 +2308,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8477365.png"
+  },
+  {
+    "id": 8477384,
+    "name": "Joshua Brown",
+    "position": "D",
+    "jerseyNumber": 44,
+    "currentTeam": "EDM",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8477384.png"
   },
   {
     "id": 8477402,
@@ -4774,20 +4774,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8479385.png"
   },
   {
-    "id": 8479390,
-    "name": "Taylor Raddysh",
-    "position": "R",
-    "jerseyNumber": 14,
-    "currentTeam": "NYR",
-    "division": "Metropolitan",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479390.png"
-  },
-  {
     "id": 8479393,
     "name": "Noah Gregor",
     "position": "L",
@@ -5332,20 +5318,6 @@
     "nationality": "SWE",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8480003.png"
-  },
-  {
-    "id": 8480007,
-    "name": "Jonas Rondbjerg",
-    "position": "R",
-    "jerseyNumber": 46,
-    "currentTeam": "VGK",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "DNK",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8480007.png"
   },
   {
     "id": 8480009,
@@ -6300,6 +6272,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480851.png"
   },
   {
+    "id": 8480853,
+    "name": "Liam Foudy",
+    "position": "C",
+    "jerseyNumber": 43,
+    "currentTeam": "NYI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8480853.png"
+  },
+  {
     "id": 8480855,
     "name": "Jack McBain",
     "position": "C",
@@ -7196,20 +7182,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481582.png"
   },
   {
-    "id": 8481592,
-    "name": "Jakob Pelletier",
-    "position": "L",
-    "jerseyNumber": 22,
-    "currentTeam": "TBL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481592.png"
-  },
-  {
     "id": 8481593,
     "name": "Jayden Struble",
     "position": "D",
@@ -7488,20 +7460,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481719.png"
-  },
-  {
-    "id": 8481720,
-    "name": "Nick Abruzzese",
-    "position": "C",
-    "jerseyNumber": 80,
-    "currentTeam": "TBL",
-    "division": "Atlantic",
-    "conference": "Eastern",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "USA",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481720.png"
   },
   {
     "id": 8481721,
@@ -7992,6 +7950,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482124.png"
+  },
+  {
+    "id": 8482125,
+    "name": "Alexander Holtz",
+    "position": "R",
+    "jerseyNumber": 10,
+    "currentTeam": "VGK",
+    "division": "Pacific",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "SWE",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8482125.png"
   },
   {
     "id": 8482132,
@@ -9308,6 +9280,20 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8483447.png"
+  },
+  {
+    "id": 8483448,
+    "name": "Isaiah George",
+    "position": "D",
+    "jerseyNumber": 36,
+    "currentTeam": "NYI",
+    "division": "Metropolitan",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "CAN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8483448.png"
   },
   {
     "id": 8483450,
@@ -10794,20 +10780,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8484834.png"
   },
   {
-    "id": 8484857,
-    "name": "Carter George",
-    "position": "G",
-    "jerseyNumber": 70,
-    "currentTeam": "LAK",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8484857.png"
-  },
-  {
     "id": 8484859,
     "name": "Stian Solberg",
     "position": "D",
@@ -10974,20 +10946,6 @@
     "nationality": "RUS",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8485012.png"
-  },
-  {
-    "id": 8485138,
-    "name": "Viliam Kmec",
-    "position": "D",
-    "jerseyNumber": 74,
-    "currentTeam": "VGK",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "SVK",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8485138.png"
   },
   {
     "id": 8485351,
