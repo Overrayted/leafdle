@@ -2296,6 +2296,20 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477346.png"
   },
   {
+    "id": 8477361,
+    "name": "Cal Petersen",
+    "position": "G",
+    "jerseyNumber": null,
+    "currentTeam": "DAL",
+    "division": "Central",
+    "conference": "Western",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "USA",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8477361.png"
+  },
+  {
     "id": 8477365,
     "name": "Connor Clifton",
     "position": "D",
@@ -2602,20 +2616,6 @@
     "nationality": "CAN",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8477479.png"
-  },
-  {
-    "id": 8477480,
-    "name": "Eric Comrie",
-    "position": "G",
-    "jerseyNumber": 1,
-    "currentTeam": "SJS",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8477480.png"
   },
   {
     "id": 8477488,
@@ -6720,20 +6720,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8481163.png"
   },
   {
-    "id": 8481167,
-    "name": "Brayden Pachal",
-    "position": "D",
-    "jerseyNumber": 94,
-    "currentTeam": "CGY",
-    "division": "Pacific",
-    "conference": "Western",
-    "draftYear": null,
-    "draftTeam": "N/A",
-    "nationality": "CAN",
-    "isActive": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481167.png"
-  },
-  {
     "id": 8481186,
     "name": "Logan O'Connor",
     "position": "R",
@@ -8636,6 +8622,20 @@
     "nationality": "USA",
     "isActive": true,
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482684.png"
+  },
+  {
+    "id": 8482691,
+    "name": "Aatu Räty",
+    "position": "C",
+    "jerseyNumber": 26,
+    "currentTeam": "TOR",
+    "division": "Atlantic",
+    "conference": "Eastern",
+    "draftYear": null,
+    "draftTeam": "N/A",
+    "nationality": "FIN",
+    "isActive": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482691.png"
   },
   {
     "id": 8482699,
